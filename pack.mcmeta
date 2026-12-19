@@ -100,6 +100,15 @@
 			},
 			{
 				"formats": [
+					129,
+					512
+				],
+				"min_format": 129,
+				"max_format": 512,
+				"directory": "f26-4"
+			},
+			{
+				"formats": [
 					18,
 					26
 				],
