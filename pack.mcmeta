@@ -28,10 +28,10 @@
 		"pack_format": 15,
 		"supported_formats": [
 			15,
-			121
+			129
 		],
 		"min_format": 15,
-		"max_format": 121
+		"max_format": 129
 	},
 	"overlays": {
 		"entries": [
@@ -178,6 +178,15 @@
 				"min_format": 121,
 				"max_format": 512,
 				"directory": "biomes_26_3"
+			},
+			{
+				"formats": [
+					129,
+					512
+				],
+				"min_format": 129,
+				"max_format": 512,
+				"directory": "biomes_26_4"
 			}
 		]
 	}
